@@ -244,7 +244,8 @@
 
 
 /* リセットボタンの背景色と文字色を自由に指定 */
-.my-reset-btn .dhx_button {
+.my-reset-btn
+.dhx_button {
     background-color: #f59209f9 !important; /* 👈 好きな背景色（例: オレンジ） */
     border-color: #f59209f9 !important;
     color: #ffffff !important;
